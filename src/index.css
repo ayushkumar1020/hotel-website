@@ -1,0 +1,126 @@
+@import "tailwindcss";
+
+/* Reset */
+
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+}
+
+/* Root */
+
+:root{
+  --gold:#f59e0b;
+  --dark:#0f172a;
+  --light:#ffffff;
+}
+
+html{
+  scroll-behavior:smooth;
+}
+
+body{
+  background:#0f172a;
+  color:white;
+  overflow-x:hidden;
+  min-height:100vh;
+  -webkit-font-smoothing:antialiased;
+  -moz-osx-font-smoothing:grayscale;
+}
+
+/* Images */
+
+img{
+  max-width:100%;
+  display:block;
+}
+
+/* Links */
+
+a{
+  text-decoration:none;
+  color:inherit;
+}
+
+/* Buttons */
+
+button{
+  cursor:pointer;
+  border:none;
+  outline:none;
+}
+
+/* Inputs */
+
+input,
+textarea,
+select{
+  outline:none;
+}
+
+/* Selection */
+
+::selection{
+  background:#f59e0b;
+  color:white;
+}
+
+/* Container */
+
+.container-custom{
+  width:90%;
+  max-width:1400px;
+  margin:auto;
+}
+
+/* Section Spacing */
+
+.section{
+  padding:100px 0;
+}
+
+/* Luxury Background */
+
+.luxury-bg{
+  background:
+  linear-gradient(
+  135deg,
+  #020617,
+  #0f172a,
+  #1e293b
+  );
+}
+
+/* Gold Border */
+
+.gold-border{
+  border:1px solid rgba(245,158,11,.3);
+}
+
+/* Premium Shadow */
+
+.premium-shadow{
+  box-shadow:
+  0 10px 30px rgba(0,0,0,.3);
+}
+
+/* Hover Lift */
+
+.hover-lift{
+  transition:.4s ease;
+}
+
+.hover-lift:hover{
+  transform:translateY(-8px);
+}
+
+/* Responsive */
+
+@media(max-width:768px){
+
+  .section{
+    padding:70px 0;
+  }
+
+}
